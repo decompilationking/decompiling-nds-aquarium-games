@@ -4,11 +4,6 @@
         <SAVE_STATE>
             <ARRAY NAME="EXPANDED_PATHS" TYPE="string">
                 <A VALUE="NDS Aquarium Games:Fantasy Aquarium by DS:" />
-                <A VALUE="NDS Aquarium Games:Aquarium by DS:" />
-                <A VALUE="NDS Aquarium Games:Aquarium by DS:" />
-                <A VALUE="NDS Aquarium Games:Fantasy Aquarium by DS:" />
-                <A VALUE="NDS Aquarium Games:Fantasy Aquarium by DS:" />
-                <A VALUE="NDS Aquarium Games:Aquarium by DS:" />
                 <A VALUE="NDS Aquarium Games:" />
             </ARRAY>
             <STATE NAME="SHOW_TABLE" TYPE="boolean" VALUE="false" />
