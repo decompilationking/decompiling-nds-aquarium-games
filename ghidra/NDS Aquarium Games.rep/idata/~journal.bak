@@ -1,0 +1,13 @@
+FADD:/NewFolder
+FMV:/NewFolder:/Aquarium by DS
+FADD:/Aquarium by DS/NewFolder
+FMV:/Aquarium by DS/NewFolder:/Aquarium by DS/Fantasy Aquarium by DS
+FMV:/Aquarium by DS/Fantasy Aquarium by DS:/Fantasy Aquarium by DS
+IADD:00000000:/Fantasy Aquarium by DS/arm7.bin
+IDSET:/Fantasy Aquarium by DS/arm7.bin:c0a84438cc9c5990534997200
+IADD:00000001:/Fantasy Aquarium by DS/arm9.bin
+IDSET:/Fantasy Aquarium by DS/arm9.bin:c0a84438cca36015319535800
+IADD:00000002:/Aquarium by DS/arm7.bin
+IDSET:/Aquarium by DS/arm7.bin:c0a84438ccb56087888466000
+IADD:00000003:/Aquarium by DS/arm9.bin
+IDSET:/Aquarium by DS/arm9.bin:c0a84438ccba6108029263000
